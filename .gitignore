@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+dist/
+.env
+.env.local
+pgdata/
+.idea/
+.vscode/
+.DS_Store
+*.log
