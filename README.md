@@ -79,6 +79,7 @@ The dashboard is available at `http://localhost:5173`, the API at `http://localh
 
 ---
 
-## License
+## Current state
 
-MIT
+Infrastructure and data model are in place. Ingestion pipeline,
+alert engine and dashboard are in active development.
